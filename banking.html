@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Services</title>
+    <link rel="stylesheet" href="styles.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="text-center">
+  <h1>Let's get some <span>mooooooooooooney</span>!!!</h1>
+
+<div class="container text-center mt-4">
+  <!-- First row: Outputs -->
+  <div class="row g-3 justify-content-center">
+    <div class="col-12 col-md-4 bank-section deposit">
+      <h3>Deposit</h3>
+      <output id="depositOutput">$0</output>
+    </div>
+    <div class="col-12 col-md-4 bank-section withdraw">
+      <h3>Withdraw</h3>
+      <output id="withdrawOutput">$0</output>
+    </div>
+    <div class="col-12 col-md-4 bank-section balance">
+      <h3>Balance</h3>
+      <output id="balanceOutput">$0</output>
+    </div>
+  </div>
+
+  <!-- Second row: Inputs -->
+  <div class="row g-3 justify-content-center mt-4">
+    <div class="col-12 col-md-4 bank-section depositIn">
+      <h3>Please Deposit</h3>
+      <input type="number" id="deposit" placeholder="$Amount you want to deposit" class="form-control">
+      <button id="depositBtn" class="btn btn-dark mt-2">Deposit</button>
+    </div>
+    <div class="col-12 col-md-4 bank-section withdrawIn">
+      <h3>Please Withdraw</h3>
+      <input type="number" id="withdraw" placeholder="$Amount you want to withdraw" class="form-control">
+      <button id="withdrawBtn" class="btn btn-dark mt-2">Withdraw</button>
+    </div>
+  </div>
+</div>
+
+
+    <!--JS file-->
+    <script src="banking.js"></script>
+</body>
+</html>

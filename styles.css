@@ -1,0 +1,56 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: lch(94.01% 10.88 201.48) !important;
+}
+span {
+  color: hwb(110 8% 13%);
+}
+
+.bank-section {
+  padding: clamp(10px, 2vw, 30px);
+  margin-top: clamp(8px, 1.5vw, 20px); /* vertical spacing */
+  border-radius: 12px;
+  text-align: center;
+  color: hsl(0, 0%, 100%);
+}
+
+
+/* Section-specific colors */
+.deposit {
+  background-color: #45f545;
+}
+
+.withdraw {
+  background-color: hsl(39, 81%, 58%);
+}
+
+.balance {
+  background-color: oklch(75.565% 0.13475 316.06);
+}
+
+/*Input*/
+.depositIn{
+    background-color:lch(66.03% 84.82 322.22);
+}
+.withdrawIn{
+    background-color:oklab(57.126% -0.02321 -0.15194);
+}
+output {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/*buttons*/
+button {
+  background-color: lab(68.09% 42.05 57.5);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 8px;
+}
